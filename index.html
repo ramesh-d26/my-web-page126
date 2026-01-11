@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stark Tech Consultancy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --glass: rgba(255,255,255,0.15);
+  --border: rgba(255,255,255,0.25);
+  --grad: linear-gradient(90deg,#00eaff,#9b5cff);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:#0b0f1a;color:#fff;overflow-x:hidden}
+
+/* background */
+.bg{
+  position:fixed;inset:0;z-index:-1;
+  background:
+    radial-gradient(circle at 20% 20%, #00f5ff33, transparent 40%),
+    radial-gradient(circle at 80% 80%, #7c00ff33, transparent 40%);
+}
+
+/* navbar */
+nav{position:fixed;top:0;width:100%;z-index:100;backdrop-filter:blur(20px);background:rgba(0,0,0,.4);border-bottom:1px solid var(--border);}
+.nav-box{max-width:1200px;margin:auto;padding:15px 30px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.nav-logo img{width:55px;height:55px;border-radius:50%;animation:glow 2.5s infinite alternate}
+@keyframes glow{from{box-shadow:0 0 25px #00eaff}to{box-shadow:0 0 45px #9b5cff}}
+nav ul{list-style:none;display:flex;gap:25px}
+nav a{color:#fff;text-decoration:none;font-weight:500}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding-top:120px}
+.hero-box{background:var(--glass);border:1px solid var(--border);backdrop-filter:blur(25px);border-radius:35px;padding:70px}
+.hero img{width:220px;height:220px;border-radius:50%;animation:pulse 2.5s infinite}
+@keyframes pulse{0%{box-shadow:0 0 30px #00eaff}50%{box-shadow:0 0 60px #9b5cff}100%{box-shadow:0 0 30px #00eaff}}
+.hero h1{font-size:3.5rem;background:var(--grad);-webkit-background-clip:text;color:transparent}
+
+section{padding:120px 8%}
+.title{text-align:center;margin-bottom:60px}
+.title h2{font-size:2.8rem;background:var(--grad);-webkit-background-clip:text;color:transparent}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.project-link{text-decoration:none;color:#fff}
+.card{position:relative;overflow:hidden;border-radius:30px;background:#111}
+.card img{width:100%;height:230px;object-fit:cover;transition:.6s}
+.card::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,#000,transparent)}
+.card h3{position:absolute;bottom:20px;left:20px}
+.card:hover img{transform:scale(1.15)}
+
+/* form */
+.form{max-width:720px;margin:auto;background:var(--glass);border:1px solid var(--border);backdrop-filter:blur(20px);border-radius:35px;padding:50px}
+input,select,textarea{width:100%;background:#00000055;border:1px solid #ffffff33;color:#fff;padding:15px;border-radius:14px;margin-bottom:20px}
+button{width:100%;padding:18px;border:none;border-radius:16px;font-size:1.1rem;font-weight:600;background:var(--grad);cursor:pointer}
+
+/* contact */
+.contact{text-align:center}
+.contact a{margin:0 15px;color:#00eaff;font-weight:600;text-decoration:none}
+
+/* footer */
+footer{text-align:center;padding:30px;opacity:.7}
+
+@media(max-width:768px){
+  nav ul{display:none}
+  .hero h1{font-size:2.4rem}
+  .hero img{width:180px;height:180px}
+}
+</style>
+</head>
+
+<body>
+<div class="bg"></div>
+
+<nav>
+  <div class="nav-box">
+    <div class="nav-logo">
+      <img src="images/logo.png">
+      <span>Stark Tech</span>
+    </div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#apply">Apply</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="hero" id="home">
+  <div class="hero-box">
+    <img src="images/logo.png">
+    <h1>Stark Tech Consultancy</h1>
+    <p>ECE Mini & Major Project Agency</p>
+  </div>
+</div>
+
+<!-- FIXED: ALL PROJECTS SHOWN -->
+<section id="projects">
+  <div class="title"><h2>Projects</h2></div>
+  <div class="projects">
+
+    <a href="https://www.instagram.com/reel/DO04LOwDQE2/" target="_blank" class="project-link">
+      <div class="card"><img src="images/smart-battery.jpg"><h3>Smart Battery Monitoring</h3></div>
+    </a>
+
+    <a href="https://www.instagram.com/reel/DRe6eFUk6Fa/" target="_blank" class="project-link">
+      <div class="card"><img src="images/smart-helmet.jpg"><h3>Smart Helmet</h3></div>
+    </a>
+
+    <a href="https://www.instagram.com/reel/DRKbTYHk7jx/" target="_blank" class="project-link">
+      <div class="card"><img src="images/smart surveillance car.jpeg"><h3>Smart Surveillance Car</h3></div>
+    </a>
+
+    <a href="https://www.instagram.com/reel/DO04LOwDQE2/" target="_blank" class="project-link">
+      <div class="card"><img src="images/woman-safety.jpg"><h3>IoT Women Safety System</h3></div>
+    </a>
+
+    <a href="https://www.instagram.com/reel/DO04LOwDQE2/" target="_blank" class="project-link">
+      <div class="card"><img src="images/smart-radar.jpg"><h3>Smart Radar System</h3></div>
+    </a>
+
+    <a href="https://www.instagram.com/reel/DRAPiq4CQIK/" target="_blank" class="project-link">
+      <div class="card"><img src="images/smart-agriculture.jpg"><h3>Smart Agriculture</h3></div>
+    </a>
+
+    <a href="https://www.instagram.com/reel/DO04LOwDQE2/" target="_blank" class="project-link">
+      <div class="card"><img src="images/environment-monitor.jpg"><h3>Environment Monitor</h3></div>
+    </a>
+
+  </div>
+</section>
+
+<section id="apply">
+  <div class="title"><h2>Apply Now</h2></div>
+  <div class="form">
+    <form action="https://formsubmit.co/fe39d6511635988cda0d49eb540acebe" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="Student Name" placeholder="Student Name" required>
+      <input type="text" name="College Name" placeholder="College Name" required>
+      <input type="text" name="Department" value="ECE" readonly>
+      <input type="tel" name="Phone / WhatsApp" placeholder="Phone / WhatsApp" required>
+      <input type="email" name="Email" placeholder="Email" required>
+      <select name="Project Type" required>
+        <option>Mini Project</option>
+        <option>Major Project</option>
+      </select>
+      <textarea name="Project Description" rows="4" placeholder="Project Description" required></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <p>Email: starktechconsuitancy@gmail.com</p>
+  <p>Phone: +91 8147639724</p>
+  <a href="https://www.instagram.com/stark_tech_consultancy_" target="_blank">Instagram</a>
+  <a href="https://youtube.com/@starktech_3000" target="_blank">YouTube</a>
+</section>
+
+<footer>© 2026 Stark Tech Consultancy</footer>
+<h5> Design by Mohammed Hasham </h5>
+</body>
+</html>
+
+
